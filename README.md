@@ -1,5 +1,5 @@
-# Project Title:
-Real-Time Quick commerce Data analytics Pipeline
+
+# Real-Time Quick commerce Data analytics Pipeline
 ## Project Overview:
 This Project is a real-time data analytics solution that track and visualizes quick commerce sales.
 what this Project Does   -----
@@ -10,4 +10,24 @@ what this Project Does   -----
 * Programming:Python(mysql.connector.python)
 * Database:MYSQL
 * Visualization:Power BI
-* Version Control:Git & GitHub|
+* Version Control:Git & GitHub
+
+## Dashboard Preview
+
+### Sales Dashboard
+![sales dashboard](sales%20dashboard.png)
+
+### Customer Analysis
+![Customer Analysis](customer%20analysis%20dashboard.png)
+
+### Product Performance
+![Product Performance](product%20performance%20dashboard.png)
+
+### Inventory Management
+![Inventory Management](inventory%20management%20dashboard.png)
+
+### Order & Payment Analysis
+![Order & Payment](order%20&%20pyment%20dashboard.png)
+
+### Real Time Order
+![Real Time Order](real%20tme%20dashboard.png)
